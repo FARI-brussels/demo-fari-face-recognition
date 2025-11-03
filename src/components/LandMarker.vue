@@ -14,9 +14,9 @@
           <span
             >Gender: <strong class="font-weight-bold">{{ gender }} </strong>
           </span>
-          <span
+          <!-- <span
             >Age: <strong class="font-weight-bold"> {{ age.toFixed() }}</strong>
-          </span>
+          </span> -->
           <span
             >Emotion: <strong class="font-weight-bold"> {{ emotion }} </strong>
           </span>
